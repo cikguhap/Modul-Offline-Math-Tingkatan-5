@@ -1,6 +1,6 @@
 // Modul Offline Matematik T5 — service worker
 // Tukar VERSI setiap kali index.html dikemas kini supaya telefon murid menerima versi baharu.
-const VERSI = 'modul-t5-v3.1-2026-11-21';
+const VERSI = 'modul-t5-v3.1-2026-11-21-hub';
 const WAJIB = ['./index.html'];
 const PILIHAN = ['./', './manifest.webmanifest', './kiraan.js', './ikon-192.png', './ikon-512.png',
   './ikon-maskable-512.png', './apple-touch-icon.png'];
