@@ -103,6 +103,20 @@ luar talian, jawapan betul/salah/Petak Jawapan disahkan, 320–390 px, tiada BM 
 
 ---
 
+## Templat arahan bab (diselaraskan dengan keputusan Fasa 1)
+
+```
+Bab: Tingkatan 5, Bab [N] - [tajuk bab]
+Cawangan: permainan/t5-bab[NN], dicipta daripada main selepas PR sebelumnya digabungkan
+Jenis permainan: [jenis dalam bahagian 3 PROGRESS.md ini]
+Fail sasaran: permainan.html (fail tunggal bagi seluruh T5, bab ini ditambah sebagai bahagian baharu)
+```
+
+Bahagian lain templat kekal. Satu-satunya perubahan yang dibenarkan pada `index.html` ialah butang
+Mod Permainan (keputusan guru 17 Dis 2026); blok bab modul mesti kekal sama bait demi bait.
+
+---
+
 ## 6. Senarai tugasan
 - [x] Fasa 1: senarai bab, pemeriksaan soalan, pilihan permainan, keputusan guru
 - [ ] `permainan/t5-bab01` … `permainan/t5-bab08`
